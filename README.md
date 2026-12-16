@@ -38,3 +38,16 @@ The next picture shows the rim lighting reversed or + saturate(dot(viewDirWS, no
 
 <img width="1161" height="757" alt="Screenshot 2026-12-08 003329" src="https://github.com/user-attachments/assets/a797c36e-1097-4c2f-bfb7-188dbbf5de0b" />
 
+I tried to make a water that would that would have a little wave side by side. So I got the base water shader given in class and added a simple UV scroll to make it look like its moving. Since I just want to make the texture move straight down and wave a little to the sides, I reused the wave already in the code and simply multiplied ScrollX by the wave. It is a little funny since it goes from -1 to 0 to 1, so it looks like the water is being zoomed in.
+This is the code:
+
+<img width="762" height="352" alt="image" src="https://github.com/user-attachments/assets/ff11574c-5291-48da-90e5-a5e70a5f368c" />
+
+It can't really be seen moving since its a screen shot but I'll put the before and after the ScrollX wave happens.
+
+<img width="543" height="232" alt="Screenshot 2026-12-08 010600" src="https://github.com/user-attachments/assets/e471c6b5-7d28-424e-bd16-800c99f7aa49" />
+<img width="552" height="375" alt="Screenshot 2026-12-08 010544" src="https://github.com/user-attachments/assets/9ab88e9f-3e9a-498c-a0d3-00ac916d2e3c" />
+<img width="518" height="297" alt="Screenshot 2026-12-08 010608" src="https://github.com/user-attachments/assets/a0a70469-cbb0-4a47-aacd-87ce01ff6e05" />
+
+The pictures are in order of how it looks, after the last picture(When it looks like its zoomed in) it simply goes backwards, with the first picture being the beginning and end.
+
