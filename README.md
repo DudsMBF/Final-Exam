@@ -51,3 +51,18 @@ It can't really be seen moving since its a screen shot but I'll put the before a
 
 The pictures are in order of how it looks, after the last picture(When it looks like its zoomed in) it simply goes backwards, with the first picture being the beginning and end.
 
+For the hologram, my idea was to make a hologram that follows the player charges, so while the player is charging for rocket attack, the hologram line would follow that charge.
+What I ended up doing was creating a new variable(_Charge) that I could call in Player code and put that variable where the _LineSpeed would be. That way it i'll increase the speed of the lines as the _Charge rises. I also multiplied the line color by charge so when its 0, it becomes invisible and as it charges, the glow increases with it. I did it like this so both the speed and the glow would follow the same number instead of different variables, this way, it gives better feedback to the player.
+This is the code:
+
+<img width="948" height="682" alt="image" src="https://github.com/user-attachments/assets/71ce398f-ed43-4133-b357-65037dd764e2" />
+
+The following is the hologram when the charge is 0, 5 and 10, the speed can't really be seen as its a screenshot but it does get faster as the number goes up:
+Charge 0:
+<img width="1122" height="761" alt="Screenshot 2026-12-08 013117" src="https://github.com/user-attachments/assets/5608aa32-8d3a-4234-a600-0cf9ef75baa9" />
+
+Charge 5:
+<img width="1142" height="763" alt="Screenshot 2026-12-08 013155" src="https://github.com/user-attachments/assets/635d87bd-8fb3-4e25-9bd9-8c0ac9ebb67f" />
+
+Charge 10:
+<img width="1152" height="768" alt="Screenshot 2026-12-08 013220" src="https://github.com/user-attachments/assets/9907dd2d-5443-45b8-8f5f-93eba29f827c" />
